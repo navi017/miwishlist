@@ -1,0 +1,8 @@
+{
+  "appId": "com.miwishlist.app",
+  "appName": "Mi Wishlist",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
